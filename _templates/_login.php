@@ -1,6 +1,6 @@
 <?$username = $_POST['Email'];
   $password = $_POST['Password'];
- $result=verification($username,$password);
+ $result=user::login($username,$password);
     if($result){
         ?>
         <main class="container">

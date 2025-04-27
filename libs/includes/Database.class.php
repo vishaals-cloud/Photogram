@@ -17,7 +17,6 @@ class Database
             if ($connection->connect_error) {
                 die("Connection failed: " . $connection->connect_error);
             } else {
-                print("Connected successfully\n");
                 Database::$conn = $connection;
                 return Database::$conn;
             }
